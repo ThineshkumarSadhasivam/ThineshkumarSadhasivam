@@ -1,9 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="52" viewBox="0 0 1200 52" fill="none" role="img" aria-label="Currently Building &amp; Learning">
-  <rect x="2" y="10" width="40" height="32" rx="8" fill="#1D1311" stroke="#FF5722" stroke-opacity="0.65" stroke-width="1.2"/>
-  <text x="22" y="30.5" text-anchor="middle" fill="#FF8A4C" font-family="'Fira Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700">01</text>
-  <rect x="56" y="13" width="3.5" height="26" rx="1.75" fill="#FF4D2A"/>
-  <text x="72" y="33.5" fill="#F5F2F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="-0.3">Currently Building &amp; Learning</text>
-  <line x1="532" y1="26" x2="1006" y2="26" stroke="#2F201D" stroke-width="1.2"/>
-  <rect x="1020" y="13" width="178" height="26" rx="13" fill="#161212" stroke="#3B2620" stroke-width="1"/>
-  <text x="1109" y="30" text-anchor="middle" fill="#FFB296" font-family="'Fira Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.1">CURRENT FOCUS</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="58" viewBox="0 0 1200 58" fill="none" role="img" aria-label="Currently Building &amp; Learning">
+  <!-- 3D extruded number badge -->
+  <polygon points="4,13 10,8 48,8 42,13" fill="#FF7A4D" fill-opacity="0.88"/>
+  <polygon points="42,13 48,8 48,40 42,45" fill="#7C2D12"/>
+  <rect x="4" y="13" width="38" height="32" rx="4" fill="#1E1210" stroke="#FF7043" stroke-width="1.2"/>
+  <text x="23" y="34" text-anchor="middle" fill="#FFD2BC" font-family="'Fira Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="700">01</text>
+  <!-- Glowing 3D bevel vertical bar -->
+  <rect x="60" y="14" width="4" height="30" rx="2" fill="#FF4D2A"/>
+  <rect x="64" y="16" width="2" height="28" rx="1" fill="#7C2D12" fill-opacity="0.65"/>
+  <!-- Title -->
+  <text x="78" y="37" fill="#F5F2F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="-0.35">Currently Building &amp; Learning</text>
+  <line x1="542" y1="29" x2="1004" y2="29" stroke="#3B2620" stroke-width="1.3"/>
+  <!-- Pill tag with subtle 3D bottom lip -->
+  <rect x="1020" y="18" width="178" height="26" rx="13" fill="#7C2D12" fill-opacity="0.35"/>
+  <rect x="1020" y="15" width="178" height="26" rx="13" fill="#1A1211" stroke="#4A2A20" stroke-width="1.1"/>
+  <text x="1109" y="32" text-anchor="middle" fill="#FFB296" font-family="'Fira Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.15">CURRENT FOCUS</text>
 </svg>

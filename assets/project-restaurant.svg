@@ -1,100 +1,107 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" fill="none" role="img" aria-label="The Maharaja's Palace — AI dining concierge for bookings &amp; real-time table availability">
   <defs>
-    <linearGradient id="pbg" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B0C10"/>
-      <stop offset="58%" stop-color="#141010"/>
-      <stop offset="100%" stop-color="#1E120E"/>
+    <linearGradient id="bg3d" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07080B"/>
+      <stop offset="52%" stop-color="#120E0E"/>
+      <stop offset="100%" stop-color="#1F110C"/>
     </linearGradient>
-    <radialGradient id="pglow" cx="76%" cy="44%" r="52%">
-      <stop offset="0%" stop-color="#FF4D2A" stop-opacity="0.34"/>
-      <stop offset="52%" stop-color="#B83214" stop-opacity="0.11"/>
-      <stop offset="100%" stop-color="#0B0C10" stop-opacity="0"/>
+    <radialGradient id="glow3d" cx="68%" cy="42%" r="54%">
+      <stop offset="0%" stop-color="#FF5722" stop-opacity="0.38"/>
+      <stop offset="48%" stop-color="#B83214" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#07080B" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="pborder" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FF5722" stop-opacity="0.5"/>
-      <stop offset="45%" stop-color="#3B2620" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#FF8A4C" stop-opacity="0.48"/>
+    <linearGradient id="bd3d" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF7043" stop-opacity="0.62"/>
+      <stop offset="45%" stop-color="#3B2620" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#FFAB76" stop-opacity="0.58"/>
     </linearGradient>
-    <linearGradient id="ptop" x1="0" y1="0" x2="640" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="rim3d" x1="0" y1="0" x2="640" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FF4D2A" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#FF7043" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#FFD2BC" stop-opacity="0.95"/>
       <stop offset="100%" stop-color="#FF4D2A" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="accentG" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#FF8A4C"/>
-      <stop offset="100%" stop-color="#FF4D2A"/>
+    <linearGradient id="scrim" x1="0" y1="200" x2="0" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07080B" stop-opacity="0"/>
+      <stop offset="52%" stop-color="#07080B" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#07080B" stop-opacity="0.97"/>
     </linearGradient>
-    <linearGradient id="bottomFade" x1="0" y1="215" x2="0" y2="360" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B0C10" stop-opacity="0"/>
-      <stop offset="65%" stop-color="#0B0C10" stop-opacity="0.82"/>
-      <stop offset="100%" stop-color="#0B0C10" stop-opacity="0.96"/>
+    <linearGradient id="floorCut" x1="0" y1="142" x2="0" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07080B" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#07080B" stop-opacity="0"/>
     </linearGradient>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="12" cy="12" r="1" fill="#FF7043" fill-opacity="0.14"/>
-    </pattern>
-    <clipPath id="pclip">
-      <rect width="640" height="360" rx="18"/>
-    </clipPath>
+    <filter id="cardGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="cp3d"><rect width="640" height="360" rx="18"/></clipPath>
   </defs>
 
-  <g clip-path="url(#pclip)">
-    <rect width="640" height="360" fill="url(#pbg)"/>
-    <rect width="640" height="360" fill="url(#dots)"/>
-    <rect width="640" height="360" fill="url(#pglow)"/>
-    <rect x="0" y="0" width="640" height="2.2" fill="url(#ptop)"/>
+  <g clip-path="url(#cp3d)">
+    <rect width="640" height="360" fill="url(#bg3d)"/>
+    <rect width="640" height="360" fill="url(#glow3d)"/>
+    <!-- Subtle 3D perspective stage floor -->
+    <g opacity="0.55"><line x1="360.0" y1="145.0" x2="-104.0" y2="286.0" stroke="#FF5722" stroke-opacity="0.08" stroke-width="1"/>
+    <line x1="360.0" y1="145.0" x2="-26.7" y2="286.0" stroke="#FF5722" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="360.0" y1="145.0" x2="50.7" y2="286.0" stroke="#FF5722" stroke-opacity="0.16" stroke-width="1"/>
+    <line x1="360.0" y1="145.0" x2="128.0" y2="286.0" stroke="#FF5722" stroke-opacity="0.19" stroke-width="1"/>
+    <line x1="360.0" y1="145.0" x2="205.3" y2="286.0" stroke="#FF5722" stroke-opacity="0.23" stroke-width="1"/>
+    <line x1="360.0" y1="145.0" x2="282.7" y2="286.0" stroke="#FF5722" stroke-opacity="0.26" stroke-width="1"/>
+    <line x1="360.0" y1="145.0" x2="360.0" y2="286.0" stroke="#FF5722" stroke-opacity="0.30" stroke-width="1"/>
+    <line x1="360.0" y1="145.0" x2="437.3" y2="286.0" stroke="#FF5722" stroke-opacity="0.26" stroke-width="1"/>
+    <line x1="360.0" y1="145.0" x2="514.7" y2="286.0" stroke="#FF5722" stroke-opacity="0.23" stroke-width="1"/>
+    <line x1="360.0" y1="145.0" x2="592.0" y2="286.0" stroke="#FF5722" stroke-opacity="0.19" stroke-width="1"/>
+    <line x1="360.0" y1="145.0" x2="669.3" y2="286.0" stroke="#FF5722" stroke-opacity="0.16" stroke-width="1"/>
+    <line x1="360.0" y1="145.0" x2="746.7" y2="286.0" stroke="#FF5722" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="360.0" y1="145.0" x2="824.0" y2="286.0" stroke="#FF5722" stroke-opacity="0.08" stroke-width="1"/>
+    <line x1="0" y1="153.1" x2="640" y2="153.1" stroke="#FF5722" stroke-opacity="0.09" stroke-width="1"/>
+    <line x1="0" y1="169.1" x2="640" y2="169.1" stroke="#FF5722" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="0" y1="196.4" x2="640" y2="196.4" stroke="#FF5722" stroke-opacity="0.16" stroke-width="1"/>
+    <line x1="0" y1="235.3" x2="640" y2="235.3" stroke="#FF5722" stroke-opacity="0.23" stroke-width="1"/>
+    <line x1="0" y1="286.0" x2="640" y2="286.0" stroke="#FF5722" stroke-opacity="0.32" stroke-width="1"/></g>
+    <rect x="0" y="138" width="640" height="62" fill="url(#floorCut)"/>
+    <rect x="0" y="0" width="640" height="2.4" fill="url(#rim3d)"/>
 
-    <!-- Minimal window chrome -->
-    <rect x="0" y="0" width="640" height="38" fill="#0B0C10" fill-opacity="0.55"/>
-    <line x1="0" y1="38" x2="640" y2="38" stroke="#2F201D" stroke-width="1"/>
+    <!-- Glassy top chrome bar -->
+    <rect x="0" y="0" width="640" height="38" fill="#07080B" fill-opacity="0.62"/>
+    <line x1="0" y1="38" x2="640" y2="38" stroke="#3B2620" stroke-width="1"/>
     <circle cx="24" cy="19" r="4.5" fill="#FF4D2A"/>
-    <circle cx="40" cy="19" r="4.5" fill="#FF8A4C" fill-opacity="0.72"/>
-    <circle cx="56" cy="19" r="4.5" fill="#524542"/>
-    <text x="614" y="23" text-anchor="end" fill="#8C807B" font-family="'Fira Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">Restaurant-Chat-Bot</text>
+    <circle cx="40" cy="19" r="4.5" fill="#FF8A4C" fill-opacity="0.8"/>
+    <circle cx="56" cy="19" r="4.5" fill="#594743"/>
+    <text x="614" y="23" text-anchor="end" fill="#A39690" font-family="'Fira Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">Restaurant-Chat-Bot</text>
 
-    <!-- Bespoke domain artwork -->
+    <!-- 3D Isometric artwork -->
     
-    <g transform="translate(335, 58)">
-      <!-- Subtle circular aura ring -->
-      <circle cx="145" cy="108" r="98" stroke="#FF5722" stroke-opacity="0.16" stroke-width="1"/>
-      <circle cx="145" cy="108" r="76" stroke="#FF8A4C" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="4 6"/>
-      <!-- Stylized regal dome & arch -->
-      <path d="M 85 170 L 85 112 Q 85 68 145 52 Q 205 68 205 112 L 205 170" fill="#1A1210" fill-opacity="0.9" stroke="#FF7043" stroke-width="2"/>
-      <path d="M 107 170 L 107 122 Q 107 88 145 78 Q 183 88 183 122 L 183 170" fill="#120E0E" stroke="#FF4D2A" stroke-opacity="0.5" stroke-width="1.4"/>
-      <path d="M 145 36 L 145 52" stroke="#FF8A4C" stroke-width="2.2" stroke-linecap="round"/>
-      <circle cx="145" cy="31" r="4.5" fill="#FF8A4C"/>
-      <!-- Chat bubble floating left -->
-      <rect x="2" y="106" width="106" height="44" rx="12" fill="#1C1412" stroke="#FF5722" stroke-opacity="0.7" stroke-width="1.4"/>
-      <line x1="18" y1="122" x2="72" y2="122" stroke="#FFAB76" stroke-width="3" stroke-linecap="round"/>
-      <line x1="18" y1="134" x2="90" y2="134" stroke="#7E6B66" stroke-width="2.5" stroke-linecap="round"/>
-      <!-- AI Sparkle star floating right -->
-      <path d="M 244 48 L 249 63 L 264 68 L 249 73 L 244 88 L 239 73 L 224 68 L 239 63 Z" fill="#FF7043"/>
-      <path d="M 268 88 L 270.5 95.5 L 278 98 L 270.5 100.5 L 268 108 L 265.5 100.5 L 258 98 L 265.5 95.5 Z" fill="#FFAB76" fill-opacity="0.85"/>
-      <!-- Crown motif inside arch -->
-      <path d="M 125 138 L 128 118 L 140 128 L 145 113 L 150 128 L 162 118 L 165 138 Z" fill="none" stroke="#FF8A4C" stroke-width="2" stroke-linejoin="round"/>
-      <line x1="124" y1="145" x2="166" y2="145" stroke="#FF5722" stroke-width="2" stroke-linecap="round"/>
-    </g>
-    <!-- Subtle left-side minimal lines -->
-    <g transform="translate(32, 78)" opacity="0.75">
-      <rect width="128" height="10" rx="5" fill="#2A1C19"/>
-      <rect width="58" height="10" rx="5" fill="#FF4D2A"/>
-      <rect y="22" width="176" height="8" rx="4" fill="#231917"/>
-      <rect y="38" width="142" height="8" rx="4" fill="#231917"/>
-      <rect y="64" width="94" height="28" rx="14" fill="#1C1210" stroke="#FF5722" stroke-opacity="0.45" stroke-width="1"/>
-      <text x="47" y="82" text-anchor="middle" fill="#FFB296" font-family="{MONO}" font-size="10">GEMINI AI</text>
-    </g>
+  <ellipse cx="422" cy="212" rx="92" ry="28" fill="#FF4D2A" fill-opacity="0.22"/>
+  <g><polygon points="524.0,220.9 422.0,279.8 422.0,263.2 524.0,204.3" fill="#0E0808" stroke="#FF7043" stroke-opacity="0.24750000000000003" stroke-width="0.9" stroke-linejoin="round"/><polygon points="320.0,220.9 422.0,279.8 422.0,263.2 320.0,204.3" fill="#1B100E" stroke="#FF7043" stroke-opacity="0.29250000000000004" stroke-width="0.9" stroke-linejoin="round"/><polygon points="422.0,145.4 524.0,204.3 422.0,263.2 320.0,204.3" fill="#2B1814" stroke="#FF7043" stroke-opacity="0.45" stroke-width="0.9" stroke-linejoin="round"/></g>
+  <g><polygon points="436.3,170.3 420.4,179.5 420.4,122.4 436.3,113.2" fill="#3B130B" stroke="#FFC2A6" stroke-opacity="0.275" stroke-width="0.9" stroke-linejoin="round"/><polygon points="404.5,170.3 420.4,179.5 420.4,122.4 404.5,113.2" fill="#9A2B0E" stroke="#FFC2A6" stroke-opacity="0.325" stroke-width="0.9" stroke-linejoin="round"/><polygon points="420.4,104.0 436.3,113.2 420.4,122.4 404.5,113.2" fill="#FF9E6E" stroke="#FFC2A6" stroke-opacity="0.5" stroke-width="0.9" stroke-linejoin="round"/></g>
+  <g><polygon points="496.9,205.2 481.0,214.4 481.0,157.4 496.9,148.2" fill="#3B130B" stroke="#FFC2A6" stroke-opacity="0.275" stroke-width="0.9" stroke-linejoin="round"/><polygon points="465.0,205.2 481.0,214.4 481.0,157.4 465.0,148.2" fill="#9A2B0E" stroke="#FFC2A6" stroke-opacity="0.325" stroke-width="0.9" stroke-linejoin="round"/><polygon points="481.0,139.0 496.9,148.2 481.0,157.4 465.0,148.2" fill="#FF9E6E" stroke="#FFC2A6" stroke-opacity="0.5" stroke-width="0.9" stroke-linejoin="round"/></g>
+  <!-- 3D vaulted dome hovering over pillars -->
+  <path d="M 366 132 Q 422 52 478 132" fill="#2A1410" stroke="#FF8A4C" stroke-width="2.2"/>
+  <path d="M 384 132 Q 422 76 460 132" fill="#180E0D" stroke="#FF5722" stroke-opacity="0.55" stroke-width="1.3"/>
+  <line x1="422" y1="68" x2="422" y2="86" stroke="#FFD2BC" stroke-width="2.2"/>
+  <circle cx="422" cy="63" r="5" fill="#FFAB76" filter="url(#cardGlow)"/>
+  <!-- Glowing crown floating in center -->
+  <path d="M 401 136 L 404 114 L 416 125 L 422 108 L 428 125 L 440 114 L 443 136 Z" fill="#FF7043" stroke="#FFE3D6" stroke-width="1.2" stroke-linejoin="round" filter="url(#cardGlow)"/>
+  <!-- 3D tilted AI chat slabs on left -->
+  <g><polygon points="249.1,182.3 219.5,198.8 219.5,185.5 249.1,169.0" fill="#3D130A" stroke="#FFAB76" stroke-opacity="0.33" stroke-width="0.9" stroke-linejoin="round"/><polygon points="122.4,144.6 219.5,198.8 219.5,185.5 122.4,131.3" fill="#C2410C" stroke="#FFAB76" stroke-opacity="0.39" stroke-width="0.9" stroke-linejoin="round"/><polygon points="152.0,114.7 249.1,169.0 219.5,185.5 122.4,131.3" fill="#2F1914" stroke="#FFAB76" stroke-opacity="0.6" stroke-width="0.9" stroke-linejoin="round"/></g>
+  <g><polygon points="277.0,212.2 250.7,226.9 250.7,215.5 277.0,200.8" fill="#2A0F09" stroke="#FF7043" stroke-opacity="0.275" stroke-width="0.9" stroke-linejoin="round"/><polygon points="171.7,182.7 250.7,226.9 250.7,215.5 171.7,171.3" fill="#7C2D12" stroke="#FF7043" stroke-opacity="0.325" stroke-width="0.9" stroke-linejoin="round"/><polygon points="198.0,156.6 277.0,200.8 250.7,215.5 171.7,171.3" fill="#221513" stroke="#FF7043" stroke-opacity="0.5" stroke-width="0.9" stroke-linejoin="round"/></g>
+  <!-- Sparkle stars -->
+  <path d="M 526 76 L 531 92 L 547 97 L 531 102 L 526 118 L 521 102 L 505 97 L 521 92 Z" fill="#FFAB76" filter="url(#cardGlow)"/>
+  <path d="M 294 74 L 297 83 L 306 86 L 297 89 L 294 98 L 291 89 L 282 86 L 291 83 Z" fill="#FF7043" fill-opacity="0.88"/>
 
 
-    <!-- Bottom scrim for ultra-crisp text -->
-    <rect x="0" y="210" width="640" height="150" fill="url(#bottomFade)"/>
+    <!-- Bottom scrim -->
+    <rect x="0" y="200" width="640" height="160" fill="url(#scrim)"/>
 
-    <!-- Category pill -->
-    <rect x="28" y="246" width="126" height="24" rx="12" fill="#231411" stroke="#FF5722" stroke-opacity="0.55" stroke-width="1"/>
-    <text x="91.2" y="262" text-anchor="middle" fill="#FFB296" font-family="'Fira Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="600" letter-spacing="1">AI CONCIERGE</text>
+    <!-- Category pill with 3D lip -->
+    <rect x="28" y="248" width="126" height="24" rx="12" fill="#5C1A0B" fill-opacity="0.55"/>
+    <rect x="28" y="246" width="126" height="24" rx="12" fill="#251310" stroke="#FF7043" stroke-opacity="0.68" stroke-width="1"/>
+    <text x="91.2" y="262" text-anchor="middle" fill="#FFD2BC" font-family="'Fira Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="600" letter-spacing="1">AI CONCIERGE</text>
 
-    <!-- Card title & subtitle -->
-    <text x="28" y="305" fill="#F5F2F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="-0.4">The Maharaja's Palace</text>
-    <text x="28" y="330" fill="#B6ABA6" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400">AI dining concierge for bookings &amp; real-time table availability</text>
+    <!-- 3D depth-shadow title -->
+    <text x="30" y="307" fill="#3D1207" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="800" letter-spacing="-0.45">The Maharaja's Palace</text>
+    <text x="28" y="305" fill="#F7F3F1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="800" letter-spacing="-0.45">The Maharaja's Palace</text>
+    <text x="28" y="331" fill="#C4B6AF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400">AI dining concierge for bookings &amp; real-time table availability</text>
   </g>
-
-  <rect x="0.75" y="0.75" width="638.5" height="358.5" rx="17.5" stroke="url(#pborder)" stroke-width="1.4"/>
+  <rect x="0.8" y="0.8" width="638.4" height="358.4" rx="17.5" stroke="url(#bd3d)" stroke-width="1.5"/>
 </svg>
