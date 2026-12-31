@@ -1,106 +1,115 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" fill="none" role="img" aria-label="Crop Advisory System — Field mapping, zone configuration, scanning &amp; crop advisory">
   <defs>
-    <linearGradient id="pbg" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B0C10"/>
-      <stop offset="58%" stop-color="#141010"/>
-      <stop offset="100%" stop-color="#1E120E"/>
+    <linearGradient id="bg3d" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07080B"/>
+      <stop offset="52%" stop-color="#120E0E"/>
+      <stop offset="100%" stop-color="#1F110C"/>
     </linearGradient>
-    <radialGradient id="pglow" cx="76%" cy="42%" r="52%">
-      <stop offset="0%" stop-color="#FF4D2A" stop-opacity="0.34"/>
-      <stop offset="52%" stop-color="#B83214" stop-opacity="0.11"/>
-      <stop offset="100%" stop-color="#0B0C10" stop-opacity="0"/>
+    <radialGradient id="glow3d" cx="66%" cy="44%" r="54%">
+      <stop offset="0%" stop-color="#FF5722" stop-opacity="0.38"/>
+      <stop offset="48%" stop-color="#B83214" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#07080B" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="pborder" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FF5722" stop-opacity="0.5"/>
-      <stop offset="45%" stop-color="#3B2620" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#FF8A4C" stop-opacity="0.48"/>
+    <linearGradient id="bd3d" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF7043" stop-opacity="0.62"/>
+      <stop offset="45%" stop-color="#3B2620" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#FFAB76" stop-opacity="0.58"/>
     </linearGradient>
-    <linearGradient id="ptop" x1="0" y1="0" x2="640" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="rim3d" x1="0" y1="0" x2="640" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FF4D2A" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#FF7043" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#FFD2BC" stop-opacity="0.95"/>
       <stop offset="100%" stop-color="#FF4D2A" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="accentG" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#FF8A4C"/>
-      <stop offset="100%" stop-color="#FF4D2A"/>
+    <linearGradient id="scrim" x1="0" y1="200" x2="0" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07080B" stop-opacity="0"/>
+      <stop offset="52%" stop-color="#07080B" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#07080B" stop-opacity="0.97"/>
     </linearGradient>
-    <linearGradient id="bottomFade" x1="0" y1="215" x2="0" y2="360" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B0C10" stop-opacity="0"/>
-      <stop offset="65%" stop-color="#0B0C10" stop-opacity="0.82"/>
-      <stop offset="100%" stop-color="#0B0C10" stop-opacity="0.96"/>
+    <linearGradient id="floorCut" x1="0" y1="142" x2="0" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07080B" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#07080B" stop-opacity="0"/>
     </linearGradient>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="12" cy="12" r="1" fill="#FF7043" fill-opacity="0.14"/>
-    </pattern>
-    <clipPath id="pclip">
-      <rect width="640" height="360" rx="18"/>
-    </clipPath>
+    <filter id="cardGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="cp3d"><rect width="640" height="360" rx="18"/></clipPath>
   </defs>
 
-  <g clip-path="url(#pclip)">
-    <rect width="640" height="360" fill="url(#pbg)"/>
-    <rect width="640" height="360" fill="url(#dots)"/>
-    <rect width="640" height="360" fill="url(#pglow)"/>
-    <rect x="0" y="0" width="640" height="2.2" fill="url(#ptop)"/>
+  <g clip-path="url(#cp3d)">
+    <rect width="640" height="360" fill="url(#bg3d)"/>
+    <rect width="640" height="360" fill="url(#glow3d)"/>
+    <!-- Subtle 3D perspective stage floor -->
+    <g opacity="0.55"><line x1="360.0" y1="145.0" x2="-104.0" y2="286.0" stroke="#FF5722" stroke-opacity="0.08" stroke-width="1"/>
+    <line x1="360.0" y1="145.0" x2="-26.7" y2="286.0" stroke="#FF5722" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="360.0" y1="145.0" x2="50.7" y2="286.0" stroke="#FF5722" stroke-opacity="0.16" stroke-width="1"/>
+    <line x1="360.0" y1="145.0" x2="128.0" y2="286.0" stroke="#FF5722" stroke-opacity="0.19" stroke-width="1"/>
+    <line x1="360.0" y1="145.0" x2="205.3" y2="286.0" stroke="#FF5722" stroke-opacity="0.23" stroke-width="1"/>
+    <line x1="360.0" y1="145.0" x2="282.7" y2="286.0" stroke="#FF5722" stroke-opacity="0.26" stroke-width="1"/>
+    <line x1="360.0" y1="145.0" x2="360.0" y2="286.0" stroke="#FF5722" stroke-opacity="0.30" stroke-width="1"/>
+    <line x1="360.0" y1="145.0" x2="437.3" y2="286.0" stroke="#FF5722" stroke-opacity="0.26" stroke-width="1"/>
+    <line x1="360.0" y1="145.0" x2="514.7" y2="286.0" stroke="#FF5722" stroke-opacity="0.23" stroke-width="1"/>
+    <line x1="360.0" y1="145.0" x2="592.0" y2="286.0" stroke="#FF5722" stroke-opacity="0.19" stroke-width="1"/>
+    <line x1="360.0" y1="145.0" x2="669.3" y2="286.0" stroke="#FF5722" stroke-opacity="0.16" stroke-width="1"/>
+    <line x1="360.0" y1="145.0" x2="746.7" y2="286.0" stroke="#FF5722" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="360.0" y1="145.0" x2="824.0" y2="286.0" stroke="#FF5722" stroke-opacity="0.08" stroke-width="1"/>
+    <line x1="0" y1="153.1" x2="640" y2="153.1" stroke="#FF5722" stroke-opacity="0.09" stroke-width="1"/>
+    <line x1="0" y1="169.1" x2="640" y2="169.1" stroke="#FF5722" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="0" y1="196.4" x2="640" y2="196.4" stroke="#FF5722" stroke-opacity="0.16" stroke-width="1"/>
+    <line x1="0" y1="235.3" x2="640" y2="235.3" stroke="#FF5722" stroke-opacity="0.23" stroke-width="1"/>
+    <line x1="0" y1="286.0" x2="640" y2="286.0" stroke="#FF5722" stroke-opacity="0.32" stroke-width="1"/></g>
+    <rect x="0" y="138" width="640" height="62" fill="url(#floorCut)"/>
+    <rect x="0" y="0" width="640" height="2.4" fill="url(#rim3d)"/>
 
-    <!-- Minimal window chrome -->
-    <rect x="0" y="0" width="640" height="38" fill="#0B0C10" fill-opacity="0.55"/>
-    <line x1="0" y1="38" x2="640" y2="38" stroke="#2F201D" stroke-width="1"/>
+    <!-- Glassy top chrome bar -->
+    <rect x="0" y="0" width="640" height="38" fill="#07080B" fill-opacity="0.62"/>
+    <line x1="0" y1="38" x2="640" y2="38" stroke="#3B2620" stroke-width="1"/>
     <circle cx="24" cy="19" r="4.5" fill="#FF4D2A"/>
-    <circle cx="40" cy="19" r="4.5" fill="#FF8A4C" fill-opacity="0.72"/>
-    <circle cx="56" cy="19" r="4.5" fill="#524542"/>
-    <text x="614" y="23" text-anchor="end" fill="#8C807B" font-family="'Fira Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">Crop_Advisory_Sytsem</text>
+    <circle cx="40" cy="19" r="4.5" fill="#FF8A4C" fill-opacity="0.8"/>
+    <circle cx="56" cy="19" r="4.5" fill="#594743"/>
+    <text x="614" y="23" text-anchor="end" fill="#A39690" font-family="'Fira Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">Crop_Advisory_Sytsem</text>
 
-    <!-- Bespoke domain artwork -->
+    <!-- 3D Isometric artwork -->
     
-    <g transform="translate(332, 54)">
-      <!-- Phone outline housing stylized field map -->
-      <rect x="74" y="8" width="136" height="206" rx="24" fill="#141010" stroke="#FF7043" stroke-opacity="0.7" stroke-width="2"/>
-      <rect x="122" y="18" width="40" height="5" rx="2.5" fill="#3B2620"/>
-      <!-- Stylized zone grid inside phone -->
-      <g transform="translate(88, 36)">
-        <rect x="0" y="0" width="50" height="44" rx="8" fill="#2C1510" stroke="#FF5722" stroke-opacity="0.6" stroke-width="1"/>
-        <rect x="58" y="0" width="50" height="44" rx="8" fill="#1F1614" stroke="#3B2620" stroke-width="1"/>
-        <rect x="0" y="52" width="50" height="44" rx="8" fill="#1F1614" stroke="#3B2620" stroke-width="1"/>
-        <rect x="58" y="52" width="50" height="44" rx="8" fill="#3B1A10" stroke="#FF8A4C" stroke-opacity="0.8" stroke-width="1.2"/>
-        <!-- Minimal leaf icon centered in active zone -->
-        <path d="M 73 84 C 73 68, 86 64, 94 64 C 94 76, 86 84, 73 84 Z" fill="#FF7043"/>
-        <path d="M 72 86 L 85 72" stroke="#141010" stroke-width="1.8" stroke-linecap="round"/>
-        <!-- Mini status strip -->
-        <rect x="0" y="110" width="108" height="32" rx="8" fill="#1B1312" stroke="#3B2620" stroke-width="1"/>
-        <rect x="12" y="122" width="46" height="6" rx="3" fill="#FF7043"/>
-        <rect x="66" y="122" width="30" height="6" rx="3" fill="#524542"/>
-      </g>
-      <!-- Scanner reticle brackets floating left -->
-      <g transform="translate(4, 58)" stroke="#FF8A4C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M 0 18 L 0 0 L 18 0"/>
-        <path d="M 42 0 L 60 0 L 60 18"/>
-        <path d="M 0 42 L 0 60 L 18 60"/>
-        <path d="M 60 42 L 60 60 L 42 60"/>
-        <line x1="8" y1="30" x2="52" y2="30" stroke="#FF4D2A" stroke-width="2"/>
-      </g>
-    </g>
-    <!-- Left stylized contour arcs -->
-    <g transform="translate(24, 78)" fill="none" stroke="#FF5722">
-      <path d="M 0 96 Q 60 46 140 62 T 240 24" stroke-opacity="0.3" stroke-width="1.5"/>
-      <path d="M 0 116 Q 60 68 140 82 T 240 44" stroke-opacity="0.45" stroke-width="1.5"/>
-      <path d="M 0 136 Q 60 90 140 102 T 240 64" stroke-opacity="0.2" stroke-width="1.2"/>
-      <circle cx="140" cy="82" r="5" fill="#FF7043" stroke="none"/>
-      <circle cx="140" cy="82" r="12" stroke="#FF7043" stroke-opacity="0.45" stroke-width="1.2"/>
-    </g>
-
-
-    <!-- Bottom scrim for ultra-crisp text -->
-    <rect x="0" y="210" width="640" height="150" fill="url(#bottomFade)"/>
-
-    <!-- Category pill -->
-    <rect x="28" y="246" width="143" height="24" rx="12" fill="#231411" stroke="#FF5722" stroke-opacity="0.55" stroke-width="1"/>
-    <text x="99.4" y="262" text-anchor="middle" fill="#FFB296" font-family="'Fira Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="600" letter-spacing="1">FLUTTER MOBILE</text>
-
-    <!-- Card title & subtitle -->
-    <text x="28" y="305" fill="#F5F2F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="-0.4">Crop Advisory System</text>
-    <text x="28" y="330" fill="#B6ABA6" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400">Field mapping, zone configuration, scanning &amp; crop advisory</text>
+  <ellipse cx="412" cy="236" rx="122" ry="30" fill="#FF4D2A" fill-opacity="0.24"/>
+  <!-- 3D extruded isometric field terrain matrix -->
+  <g><polygon points="444.9,135.9 412.0,153.7 412.0,141.7 444.9,123.9" fill="#0E0909" stroke="#4A322C" stroke-opacity="0.24750000000000003" stroke-width="0.9" stroke-linejoin="round"/><polygon points="379.1,135.9 412.0,153.7 412.0,141.7 379.1,123.9" fill="#160F0E" stroke="#4A322C" stroke-opacity="0.29250000000000004" stroke-width="0.9" stroke-linejoin="round"/><polygon points="412.0,106.0 444.9,123.9 412.0,141.7 379.1,123.9" fill="#1F1412" stroke="#4A322C" stroke-opacity="0.45" stroke-width="0.9" stroke-linejoin="round"/></g><g><polygon points="405.1,157.5 372.2,175.3 372.2,163.3 405.1,145.5" fill="#0E0909" stroke="#4A322C" stroke-opacity="0.24750000000000003" stroke-width="0.9" stroke-linejoin="round"/><polygon points="339.3,157.5 372.2,175.3 372.2,163.3 339.3,145.5" fill="#160F0E" stroke="#4A322C" stroke-opacity="0.29250000000000004" stroke-width="0.9" stroke-linejoin="round"/><polygon points="372.2,127.6 405.1,145.5 372.2,163.3 339.3,145.5" fill="#1F1412" stroke="#4A322C" stroke-opacity="0.45" stroke-width="0.9" stroke-linejoin="round"/></g><g><polygon points="365.2,179.1 332.3,197.0 332.3,185.0 365.2,167.1" fill="#0E0909" stroke="#4A322C" stroke-opacity="0.24750000000000003" stroke-width="0.9" stroke-linejoin="round"/><polygon points="299.4,179.1 332.3,197.0 332.3,185.0 299.4,167.1" fill="#160F0E" stroke="#4A322C" stroke-opacity="0.29250000000000004" stroke-width="0.9" stroke-linejoin="round"/><polygon points="332.3,149.2 365.2,167.1 332.3,185.0 299.4,167.1" fill="#1F1412" stroke="#4A322C" stroke-opacity="0.45" stroke-width="0.9" stroke-linejoin="round"/></g><g><polygon points="484.7,157.5 451.8,175.3 451.8,163.3 484.7,145.5" fill="#0E0909" stroke="#4A322C" stroke-opacity="0.24750000000000003" stroke-width="0.9" stroke-linejoin="round"/><polygon points="418.9,157.5 451.8,175.3 451.8,163.3 418.9,145.5" fill="#160F0E" stroke="#4A322C" stroke-opacity="0.29250000000000004" stroke-width="0.9" stroke-linejoin="round"/><polygon points="451.8,127.6 484.7,145.5 451.8,163.3 418.9,145.5" fill="#1F1412" stroke="#4A322C" stroke-opacity="0.45" stroke-width="0.9" stroke-linejoin="round"/></g><g><polygon points="444.9,179.1 412.0,197.0 412.0,155.0 444.9,137.1" fill="#4A150A" stroke="#FFE3D6" stroke-opacity="0.49500000000000005" stroke-width="0.9" stroke-linejoin="round"/><polygon points="379.1,179.1 412.0,197.0 412.0,155.0 379.1,137.1" fill="#C2410C" stroke="#FFE3D6" stroke-opacity="0.5850000000000001" stroke-width="0.9" stroke-linejoin="round"/><polygon points="412.0,119.2 444.9,137.1 412.0,155.0 379.1,137.1" fill="#FF7043" stroke="#FFE3D6" stroke-opacity="0.9" stroke-width="0.9" stroke-linejoin="round"/></g><g><polygon points="405.1,200.7 372.2,218.6 372.2,196.6 405.1,178.7" fill="#0E0909" stroke="#FF7043" stroke-opacity="0.30250000000000005" stroke-width="0.9" stroke-linejoin="round"/><polygon points="339.3,200.7 372.2,218.6 372.2,196.6 339.3,178.7" fill="#2A1410" stroke="#FF7043" stroke-opacity="0.35750000000000004" stroke-width="0.9" stroke-linejoin="round"/><polygon points="372.2,160.9 405.1,178.7 372.2,196.6 339.3,178.7" fill="#3E1D15" stroke="#FF7043" stroke-opacity="0.55" stroke-width="0.9" stroke-linejoin="round"/></g><g><polygon points="524.6,179.1 491.7,197.0 491.7,185.0 524.6,167.1" fill="#0E0909" stroke="#4A322C" stroke-opacity="0.24750000000000003" stroke-width="0.9" stroke-linejoin="round"/><polygon points="458.8,179.1 491.7,197.0 491.7,185.0 458.8,167.1" fill="#160F0E" stroke="#4A322C" stroke-opacity="0.29250000000000004" stroke-width="0.9" stroke-linejoin="round"/><polygon points="491.7,149.2 524.6,167.1 491.7,185.0 458.8,167.1" fill="#1F1412" stroke="#4A322C" stroke-opacity="0.45" stroke-width="0.9" stroke-linejoin="round"/></g><g><polygon points="484.7,200.7 451.8,218.6 451.8,196.6 484.7,178.7" fill="#0E0909" stroke="#FF7043" stroke-opacity="0.30250000000000005" stroke-width="0.9" stroke-linejoin="round"/><polygon points="418.9,200.7 451.8,218.6 451.8,196.6 418.9,178.7" fill="#2A1410" stroke="#FF7043" stroke-opacity="0.35750000000000004" stroke-width="0.9" stroke-linejoin="round"/><polygon points="451.8,160.9 484.7,178.7 451.8,196.6 418.9,178.7" fill="#3E1D15" stroke="#FF7043" stroke-opacity="0.55" stroke-width="0.9" stroke-linejoin="round"/></g><g><polygon points="444.9,222.3 412.0,240.2 412.0,228.2 444.9,210.3" fill="#0E0909" stroke="#4A322C" stroke-opacity="0.24750000000000003" stroke-width="0.9" stroke-linejoin="round"/><polygon points="379.1,222.3 412.0,240.2 412.0,228.2 379.1,210.3" fill="#160F0E" stroke="#4A322C" stroke-opacity="0.29250000000000004" stroke-width="0.9" stroke-linejoin="round"/><polygon points="412.0,192.5 444.9,210.3 412.0,228.2 379.1,210.3" fill="#1F1412" stroke="#4A322C" stroke-opacity="0.45" stroke-width="0.9" stroke-linejoin="round"/></g>
+  <!-- Floating 3D scan laser frame hovering above active center zone -->
+  <g transform="translate(362, 62)" stroke="#FFD2BC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" filter="url(#cardGlow)">
+    <path d="M 0 18 L 0 0 L 20 0"/>
+    <path d="M 80 0 L 100 0 L 100 18"/>
+    <path d="M 0 58 L 0 76 L 20 76"/>
+    <path d="M 80 76 L 100 76 L 100 58"/>
+  </g>
+  <!-- Crisp glowing leaf floating inside 3D scan frame -->
+  <path d="M 397 118 C 397 88, 421 80, 434 80 C 434 102, 421 118, 397 118 Z" fill="#FFE3D6" stroke="#FF4D2A" stroke-width="1.6" filter="url(#cardGlow)"/>
+  <path d="M 395 121 L 418 96" stroke="#B83214" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Left 3D angled floating phone silhouette -->
+  <g transform="translate(80, 74) skewY(-8)">
+    <rect x="6" y="6" width="84" height="142" rx="14" fill="#3B1209" stroke="#FF5722" stroke-opacity="0.4" stroke-width="1.2"/>
+    <rect width="84" height="142" rx="14" fill="#161010" stroke="#FF8A4C" stroke-opacity="0.78" stroke-width="1.6"/>
+    <rect x="28" y="8" width="28" height="4" rx="2" fill="#4A322C"/>
+    <rect x="12" y="22" width="60" height="42" rx="7" fill="#2A1612" stroke="#FF5722" stroke-opacity="0.5"/>
+    <rect x="12" y="72" width="60" height="18" rx="5" fill="#1F1513"/>
+    <rect x="18" y="78" width="32" height="6" rx="3" fill="#FF7043"/>
+    <rect x="12" y="98" width="60" height="30" rx="5" fill="#1F1513"/>
+    <rect x="18" y="106" width="44" height="5" rx="2.5" fill="#7D6B65"/>
+    <rect x="18" y="116" width="28" height="5" rx="2.5" fill="#594743"/>
   </g>
 
-  <rect x="0.75" y="0.75" width="638.5" height="358.5" rx="17.5" stroke="url(#pborder)" stroke-width="1.4"/>
+
+    <!-- Bottom scrim -->
+    <rect x="0" y="200" width="640" height="160" fill="url(#scrim)"/>
+
+    <!-- Category pill with 3D lip -->
+    <rect x="28" y="248" width="143" height="24" rx="12" fill="#5C1A0B" fill-opacity="0.55"/>
+    <rect x="28" y="246" width="143" height="24" rx="12" fill="#251310" stroke="#FF7043" stroke-opacity="0.68" stroke-width="1"/>
+    <text x="99.4" y="262" text-anchor="middle" fill="#FFD2BC" font-family="'Fira Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="600" letter-spacing="1">FLUTTER MOBILE</text>
+
+    <!-- 3D depth-shadow title -->
+    <text x="30" y="307" fill="#3D1207" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="800" letter-spacing="-0.45">Crop Advisory System</text>
+    <text x="28" y="305" fill="#F7F3F1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="800" letter-spacing="-0.45">Crop Advisory System</text>
+    <text x="28" y="331" fill="#C4B6AF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400">Field mapping, zone configuration, scanning &amp; crop advisory</text>
+  </g>
+  <rect x="0.8" y="0.8" width="638.4" height="358.4" rx="17.5" stroke="url(#bd3d)" stroke-width="1.5"/>
 </svg>
