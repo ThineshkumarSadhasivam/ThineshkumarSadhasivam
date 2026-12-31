@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="290" viewBox="0 0 1200 290" fill="none" role="img" aria-label="Thineshkumar S — Full Stack Developer and Flutter">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="290" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0C10"/>
+      <stop offset="52%" stop-color="#130E0E"/>
+      <stop offset="100%" stop-color="#1E100C"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="82%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#FF4D2A" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#C2410C" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0B0C10" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="14%" cy="95%" r="42%">
+      <stop offset="0%" stop-color="#FF8A4C" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0B0C10" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1200" y2="290" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF5722" stop-opacity="0.55"/>
+      <stop offset="35%" stop-color="#3B2620" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#2A1F1D" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#FF7043" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="topRim" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF4D2A" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#FF5722" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#FFAB76" stop-opacity="1"/>
+      <stop offset="82%" stop-color="#FF5722" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#FF4D2A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="accentRule" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF4D2A"/>
+      <stop offset="65%" stop-color="#FF8A4C"/>
+      <stop offset="100%" stop-color="#FF8A4C" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="540" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="72%" stop-color="#F5EDE8"/>
+      <stop offset="100%" stop-color="#FFC2A6"/>
+    </linearGradient>
+    <linearGradient id="emblemStroke" x1="880" y1="45" x2="1130" y2="245" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF8A4C"/>
+      <stop offset="50%" stop-color="#FF4D2A"/>
+      <stop offset="100%" stop-color="#7C2D12"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FF5722" stroke-opacity="0.065" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="gridMaskGrad" cx="68%" cy="48%" r="58%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gridMask">
+      <rect width="1200" height="290" fill="url(#gridMaskGrad)"/>
+    </mask>
+    <clipPath id="clip">
+      <rect width="1200" height="290" rx="22"/>
+    </clipPath>
+    <style>
+      .pulse {
+        animation: pulseGlow 5.5s ease-in-out infinite;
+      }
+      .sweep {
+        animation: sweepX 7s ease-in-out infinite;
+      }
+      .dot {
+        animation: dotBlink 2.4s ease-in-out infinite;
+      }
+      .float {
+        animation: floatY 6s ease-in-out infinite;
+      }
+      @keyframes pulseGlow {
+        0%, 100% { opacity: 0.72; }
+        50% { opacity: 1; }
+      }
+      @keyframes sweepX {
+        0%, 100% { transform: translateX(-160px); opacity: 0.35; }
+        50% { transform: translateX(160px); opacity: 0.9; }
+      }
+      @keyframes dotBlink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes floatY {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-6px); }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <!-- Base & ambient glow -->
+    <rect width="1200" height="290" fill="url(#bg)"/>
+    <rect width="1200" height="290" fill="url(#orb1)" class="pulse"/>
+    <rect width="1200" height="290" fill="url(#orb2)"/>
+    <rect width="1200" height="290" fill="url(#grid)" mask="url(#gridMask)"/>
+
+    <!-- Subtle top highlight rim -->
+    <rect x="0" y="0" width="1200" height="2.5" fill="url(#topRim)" class="sweep"/>
+
+    <!-- Minimal geometric emblem (right side) -->
+    <g class="float" transform="translate(0, 0)">
+      <circle cx="1010" cy="145" r="96" stroke="#FF5722" stroke-opacity="0.16" stroke-width="1"/>
+      <circle cx="1010" cy="145" r="74" stroke="#FF8A4C" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="6 8"/>
+      <rect x="944" y="79" width="132" height="132" rx="28" transform="rotate(45 1010 145)" fill="#181110" fill-opacity="0.82" stroke="url(#emblemStroke)" stroke-width="1.8"/>
+      <rect x="960" y="95" width="100" height="100" rx="20" transform="rotate(45 1010 145)" fill="none" stroke="#FF5722" stroke-opacity="0.22" stroke-width="1"/>
+      <!-- Clean code chevrons </ > inside diamond -->
+      <path d="M 986 125 L 966 145 L 986 165" stroke="#F5F2F0" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 1034 125 L 1054 145 L 1034 165" stroke="#FF7043" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 1020 119 L 1000 171" stroke="#FF8A4C" stroke-width="4" stroke-linecap="round"/>
+      <!-- Orbit nodes -->
+      <circle cx="914" cy="145" r="4" fill="#FF5722"/>
+      <circle cx="1106" cy="145" r="4" fill="#FF8A4C"/>
+      <circle cx="1010" cy="49" r="3" fill="#FF7043" fill-opacity="0.8"/>
+      <circle cx="1010" cy="241" r="3" fill="#FF5722" fill-opacity="0.7"/>
+    </g>
+
+    <!-- Diagonal decorative ticks -->
+    <line x1="780" y1="290" x2="860" y2="210" stroke="#FF5722" stroke-opacity="0.14" stroke-width="1"/>
+    <line x1="808" y1="290" x2="888" y2="210" stroke="#FF5722" stroke-opacity="0.09" stroke-width="1"/>
+
+    <!-- Status pill -->
+    <g transform="translate(64, 58)">
+      <rect width="348" height="30" rx="15" fill="#1C1210" stroke="#FF5722" stroke-opacity="0.45" stroke-width="1"/>
+      <circle cx="18" cy="15" r="4" fill="#FF5722" class="dot"/>
+      <text x="32" y="19.5" fill="#FFB296" font-family="'Fira Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">OPEN TO COLLAB • WEB DEVELOPMENT</text>
+    </g>
+
+    <!-- Main display name -->
+    <text x="64" y="158" fill="url(#nameGrad)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="-1.6">Thineshkumar S</text>
+
+    <!-- Accent rule -->
+    <rect x="64" y="178" width="260" height="3.5" rx="1.75" fill="url(#accentRule)"/>
+
+    <!-- Subtitle -->
+    <text x="64" y="216" fill="#D6CCC7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="0.2">Full Stack Developer  <tspan fill="#FF5722">•</tspan>  Flutter  <tspan fill="#FF5722">•</tspan>  India</text>
+
+    <!-- Subtle bottom handle tag -->
+    <text x="64" y="250" fill="#B6ABA6" font-family="'Fira Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" letter-spacing="0.6">github.com/ThineshkumarSadhasivam</text>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="288.5" rx="21.5" stroke="url(#borderGrad)" stroke-width="1.5"/>
+</svg>

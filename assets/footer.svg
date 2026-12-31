@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="126" viewBox="0 0 1200 126" fill="none" role="img" aria-label="Footer banner — Thineshkumar S">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1200" y2="126" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#170E0C"/>
+      <stop offset="50%" stop-color="#0D0E12"/>
+      <stop offset="100%" stop-color="#170E0C"/>
+    </linearGradient>
+    <radialGradient id="fglow" cx="50%" cy="100%" r="55%">
+      <stop offset="0%" stop-color="#FF4D2A" stop-opacity="0.35"/>
+      <stop offset="60%" stop-color="#7C2D12" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#0D0E12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fline" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF4D2A" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#FF5722" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#FFAA7B" stop-opacity="1"/>
+      <stop offset="70%" stop-color="#FF5722" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#FF4D2A" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="fclip">
+      <rect width="1200" height="126" rx="18"/>
+    </clipPath>
+    <style>
+      .wave1 { animation: waveShift 6.5s ease-in-out infinite; }
+      .wave2 { animation: waveShiftRev 8s ease-in-out infinite; }
+      @keyframes waveShift {
+        0%, 100% { opacity: 0.45; transform: translateY(0px); }
+        50% { opacity: 0.9; transform: translateY(-4px); }
+      }
+      @keyframes waveShiftRev {
+        0%, 100% { opacity: 0.3; transform: translateY(0px); }
+        50% { opacity: 0.65; transform: translateY(4px); }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#fclip)">
+    <rect width="1200" height="126" fill="url(#fbg)"/>
+    <rect width="1200" height="126" fill="url(#fglow)"/>
+    <path d="M 0 92 Q 300 58 600 88 T 1200 78 L 1200 126 L 0 126 Z" fill="#FF4D2A" fill-opacity="0.09" class="wave1"/>
+    <path d="M 0 102 Q 300 122 600 94 T 1200 102 L 1200 126 L 0 126 Z" fill="#FF8A4C" fill-opacity="0.08" class="wave2"/>
+    <path d="M 0 92 Q 300 58 600 88 T 1200 78" stroke="url(#fline)" stroke-width="1.5" class="wave1"/>
+    <rect x="0" y="0" width="1200" height="1.5" fill="url(#fline)" opacity="0.65"/>
+    <text x="600" y="46" text-anchor="middle" fill="#F5F2F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18.5" font-weight="600" letter-spacing="0.4">Thanks for stopping by</text>
+    <text x="600" y="69" text-anchor="middle" fill="#B6ABA6" font-family="'Fira Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" letter-spacing="1.8">THINESHKUMAR S  •  FULL STACK &amp; FLUTTER</text>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="124.5" rx="17.5" stroke="#3B2620" stroke-width="1.2"/>
+</svg>
